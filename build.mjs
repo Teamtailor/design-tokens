@@ -5,7 +5,19 @@ import { loadSet, NAMESPACES, utilityName } from './resolve-tokens.mjs';
 
 const tokens = JSON.parse(readFileSync('tokens.json', 'utf8'));
 
-const spectrum = loadSet(tokens, 'Spectrum');
+// Ramps that follow Tailwind end at 950; they used to end at 1000. Until apps
+// have moved over, each such ramp also gets a deprecated 1000 equal to its 950.
+// Remove this once nothing uses red-1000 and the like.
+const withDeprecated1000 = (list) =>
+  list.flatMap((t) => {
+    const [, ramp, step] = t.path;
+    const has1000 = list.some((o) => o.path[1] === ramp && o.path[2] === '1000');
+    if (step !== '950' || has1000) return [t];
+    const path = ['color', ramp, '1000'];
+    return [t, { ...t, path, name: path.join('-'), deprecated: `use ${ramp}-950` }];
+  });
+
+const spectrum = withDeprecated1000(loadSet(tokens, 'Spectrum'));
 const light = loadSet(tokens, 'Light');
 const dark = loadSet(tokens, 'Dark');
 
@@ -56,8 +68,9 @@ const toReactNative = (value) => {
 
 const reactColors = (list) => nest(list, (t) => toReactNative(t.value), camel);
 
-const cssVars = (selector, list) =>
-  `${selector} {\n${list.map((t) => `  --${t.name}: ${t.value};`).join('\n')}\n}`;
+const cssVar = (t) => `  --${t.name}: ${t.value};${t.deprecated ? ` /* deprecated: ${t.deprecated} */` : ''}`;
+
+const cssVars = (selector, list) => `${selector} {\n${list.map(cssVar).join('\n')}\n}`;
 
 // The block is `inline` so utilities keep var(--color-…) rather than a theme
 // variable resolved once at :root; that is what lets .theme-dark on a wrapper
@@ -72,7 +85,7 @@ const tailwindTheme = () => {
       )
       .join('\n')
   );
-  const spectrumLines = spectrum.map((t) => `  --${t.name}: ${t.value};`).join('\n');
+  const spectrumLines = spectrum.map(cssVar).join('\n');
   return `@theme inline {\n${[spectrumLines, ...blocks].join('\n\n')}\n}\n`;
 };
 

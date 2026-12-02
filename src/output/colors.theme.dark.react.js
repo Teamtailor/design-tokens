@@ -21,19 +21,19 @@ module.exports = /** @type {const} */ {
       "translucent": "rgba(52, 53, 58, 0.25)"
     },
     "success": {
-      "default": "#0c310e",
-      "strong": "#16651a"
+      "default": "#032e15",
+      "strong": "#016630"
     },
     "danger": {
-      "default": "#4f1212",
+      "default": "#460809",
       "strong": "#9f0712"
     },
     "warning": {
-      "default": "#492009",
+      "default": "#461901",
       "strong": "#973c00"
     },
     "info": {
-      "default": "#09354e",
+      "default": "#052f4a",
       "strong": "#00598a"
     },
     "action": {
@@ -55,93 +55,93 @@ module.exports = /** @type {const} */ {
       "softActiveSolid": "#533e3d"
     },
     "copilot": {
-      "default": "#371254",
+      "default": "#3c0366",
       "weak": "#59168b",
       "medium": "#6e11b0",
       "strong": "#9810fa"
     },
     "decorative": {
       "amber": {
-        "default": "#492009",
-        "weak": "#492009",
+        "default": "#461901",
+        "weak": "#461901",
         "medium": "#e17100",
         "strong": "#e17100"
       },
       "orange": {
-        "default": "#4c1b0b",
-        "weak": "#4c1b0b",
+        "default": "#441306",
+        "weak": "#441306",
         "medium": "#f54900",
         "strong": "#f54900"
       },
       "lime": {
-        "default": "#23350d",
-        "weak": "#23350d",
+        "default": "#192e03",
+        "weak": "#192e03",
         "medium": "#5ea500",
         "strong": "#5ea500"
       },
       "green": {
-        "default": "#0c310e",
-        "weak": "#0c310e",
-        "medium": "#17a31c",
-        "strong": "#17a31c"
+        "default": "#032e15",
+        "weak": "#032e15",
+        "medium": "#00a63e",
+        "strong": "#00a63e"
       },
       "emerald": {
-        "default": "#042f24",
-        "weak": "#042f24",
+        "default": "#002c22",
+        "weak": "#002c22",
         "medium": "#096",
         "strong": "#096"
       },
       "teal": {
-        "default": "#0d312f",
-        "weak": "#0d312f",
+        "default": "#022f2e",
+        "weak": "#022f2e",
         "medium": "#009689",
         "strong": "#009689"
       },
       "cyan": {
-        "default": "#0f3543",
-        "weak": "#0f3543",
+        "default": "#053345",
+        "weak": "#053345",
         "medium": "#0092b8",
         "strong": "#0092b8"
       },
       "lightBlue": {
-        "default": "#09354e",
-        "weak": "#09354e",
+        "default": "#052f4a",
+        "weak": "#052f4a",
         "medium": "#0084d1",
         "strong": "#0084d1"
       },
       "blue": {
-        "default": "#132558",
-        "weak": "#132558",
+        "default": "#162456",
+        "weak": "#162456",
         "medium": "#155dfc",
         "strong": "#155dfc"
       },
       "indigo": {
-        "default": "#1f1d53",
-        "weak": "#1f1d53",
+        "default": "#1e1a4d",
+        "weak": "#1e1a4d",
         "medium": "#4f39f6",
         "strong": "#4f39f6"
       },
       "violet": {
-        "default": "#30125e",
-        "weak": "#30125e",
+        "default": "#2f0d68",
+        "weak": "#2f0d68",
         "medium": "#7f22fe",
         "strong": "#7f22fe"
       },
       "purple": {
-        "default": "#371254",
-        "weak": "#371254",
+        "default": "#3c0366",
+        "weak": "#3c0366",
         "medium": "#9810fa",
         "strong": "#9810fa"
       },
       "fuchsia": {
-        "default": "#48114b",
-        "weak": "#48114b",
+        "default": "#4b004f",
+        "weak": "#4b004f",
         "medium": "#c800de",
         "strong": "#c800de"
       },
       "yellow": {
-        "default": "#46270b",
-        "weak": "#46270b",
+        "default": "#432004",
+        "weak": "#432004",
         "medium": "#d08700",
         "strong": "#d08700"
       },
@@ -152,20 +152,20 @@ module.exports = /** @type {const} */ {
         "strong": "#57595f"
       },
       "cerise": {
-        "default": "#490d25",
-        "weak": "#490d25",
+        "default": "#510424",
+        "weak": "#510424",
         "medium": "#e60076",
         "strong": "#e60076"
       },
       "rose": {
-        "default": "#43091b",
-        "weak": "#43091b",
+        "default": "#4d0218",
+        "weak": "#4d0218",
         "medium": "#ec003f",
         "strong": "#ec003f"
       },
       "red": {
-        "default": "#4f1212",
-        "weak": "#4f1212",
+        "default": "#460809",
+        "weak": "#460809",
         "medium": "#e7000b",
         "strong": "#e7000b"
       },
@@ -234,7 +234,7 @@ module.exports = /** @type {const} */ {
         "medium": "#3c6300"
       },
       "green": {
-        "medium": "#16651a"
+        "medium": "#016630"
       },
       "emerald": {
         "medium": "#006045"
@@ -381,13 +381,13 @@ module.exports = /** @type {const} */ {
       },
       "cyan": {
         "default": "#ecfeff",
-        "weak": "#a4f3fc",
+        "weak": "#a2f4fd",
         "medium": "#fff",
         "strong": "#fff"
       },
       "teal": {
         "default": "#f0fdfa",
-        "weak": "#a1eedf",
+        "weak": "#96f7e4",
         "medium": "#fff",
         "strong": "#fff"
       },
@@ -399,7 +399,7 @@ module.exports = /** @type {const} */ {
       },
       "green": {
         "default": "#f0fdf4",
-        "weak": "#bff3c0",
+        "weak": "#b9f8cf",
         "medium": "#fff",
         "strong": "#fff"
       },
@@ -468,7 +468,7 @@ module.exports = /** @type {const} */ {
       "weak": "#9c8d84"
     },
     "success": {
-      "default": "#17a31c",
+      "default": "#00a63e",
       "strong": "#fff"
     },
     "danger": {
@@ -539,14 +539,14 @@ module.exports = /** @type {const} */ {
         "strong": "#fff"
       },
       "cyan": {
-        "default": "#a4f3fc",
-        "weak": "#a4f3fc",
+        "default": "#a2f4fd",
+        "weak": "#a2f4fd",
         "medium": "#fff",
         "strong": "#fff"
       },
       "teal": {
-        "default": "#a1eedf",
-        "weak": "#a1eedf",
+        "default": "#96f7e4",
+        "weak": "#96f7e4",
         "medium": "#fff",
         "strong": "#fff"
       },
@@ -557,8 +557,8 @@ module.exports = /** @type {const} */ {
         "strong": "#fff"
       },
       "green": {
-        "default": "#bff3c0",
-        "weak": "#bff3c0",
+        "default": "#b9f8cf",
+        "weak": "#b9f8cf",
         "medium": "#fff",
         "strong": "#fff"
       },

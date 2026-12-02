@@ -21,6 +21,10 @@ Import the generated `@theme` block after Tailwind's own theme. It adds the spec
 
 The functional colours point at variables, so the theme files below are still needed at runtime, and `colors-spectrum.css` if your own CSS uses `var(--color-zinc-100)` and similar.
 
+#### Deprecated `-1000` steps
+
+Every ramp except stone, pink, citron and zinc now uses Tailwind's default colours and ends at `950`. Until apps have moved over, these ramps still have a deprecated `1000` (for example `bg-red-1000`) with the same value as `950`. Use `950` instead; the `1000` steps will be removed.
+
 ### Tailwind v3
 
 To use this inside your Tailwind config you should import the relevant config into `tailwind.config.js` inside your project and override the theme conf for that setting.
