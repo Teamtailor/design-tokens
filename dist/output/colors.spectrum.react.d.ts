@@ -46,6 +46,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     cerise: {
@@ -59,6 +60,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     fuchsia: {
@@ -72,6 +74,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     purple: {
@@ -85,6 +88,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     violet: {
@@ -98,6 +102,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     indigo: {
@@ -111,6 +116,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     blue: {
@@ -124,6 +130,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     lightBlue: {
@@ -137,6 +144,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     cyan: {
@@ -150,6 +158,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     teal: {
@@ -163,6 +172,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     emerald: {
@@ -176,6 +186,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     green: {
@@ -189,6 +200,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     lime: {
@@ -202,6 +214,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     yellow: {
@@ -215,6 +228,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     amber: {
@@ -228,6 +242,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     orange: {
@@ -241,6 +256,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     red: {
@@ -254,6 +270,7 @@ declare const _exports: {
         "700": string;
         "800": string;
         "900": string;
+        "950": string;
         "1000": string;
     };
     stone: {

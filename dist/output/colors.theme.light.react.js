@@ -22,7 +22,7 @@ module.exports = /** @type {const} */ {
         },
         "success": {
             "default": "#f0fdf4",
-            "strong": "#26c12b"
+            "strong": "#00c950"
         },
         "danger": {
             "default": "#fef2f2",
@@ -81,9 +81,9 @@ module.exports = /** @type {const} */ {
             },
             "green": {
                 "default": "#f0fdf4",
-                "weak": "#defade",
-                "medium": "#26c12b",
-                "strong": "#16651a"
+                "weak": "#dcfce7",
+                "medium": "#00c950",
+                "strong": "#016630"
             },
             "emerald": {
                 "default": "#ecfdf5",
@@ -93,13 +93,13 @@ module.exports = /** @type {const} */ {
             },
             "teal": {
                 "default": "#f0fdfa",
-                "weak": "#d7f9f2",
+                "weak": "#cbfbf1",
                 "medium": "#00bba7",
                 "strong": "#005f5a"
             },
             "cyan": {
                 "default": "#ecfeff",
-                "weak": "#d9f9fc",
+                "weak": "#cefafe",
                 "medium": "#00b8db",
                 "strong": "#005f78"
             },
@@ -234,7 +234,7 @@ module.exports = /** @type {const} */ {
                 "medium": "#3c6300"
             },
             "green": {
-                "medium": "#16651a"
+                "medium": "#016630"
             },
             "emerald": {
                 "medium": "#006045"
@@ -398,8 +398,8 @@ module.exports = /** @type {const} */ {
                 "strong": "#fff"
             },
             "green": {
-                "default": "#17a31c",
-                "weak": "#16651a",
+                "default": "#00a63e",
+                "weak": "#016630",
                 "medium": "#fff",
                 "strong": "#fff"
             },
@@ -468,7 +468,7 @@ module.exports = /** @type {const} */ {
             "weak": "#beb4a9"
         },
         "success": {
-            "default": "#17a31c",
+            "default": "#00a63e",
             "strong": "#fff"
         },
         "danger": {
@@ -557,8 +557,8 @@ module.exports = /** @type {const} */ {
                 "strong": "#fff"
             },
             "green": {
-                "default": "#17a31c",
-                "weak": "#16651a",
+                "default": "#00a63e",
+                "weak": "#016630",
                 "medium": "#fff",
                 "strong": "#fff"
             },
