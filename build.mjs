@@ -1,45 +1,13 @@
 // Builds src/output and dist/output from tokens.json. Run with `npm run build`.
 import { readFileSync, writeFileSync } from 'node:fs';
 import Color from 'colorjs.io';
+import { loadSet, NAMESPACES, utilityName } from './resolve-tokens.mjs';
 
 const tokens = JSON.parse(readFileSync('tokens.json', 'utf8'));
 
-// Keys become CSS variable names and object paths, so they must be
-// lowercase kebab-case (or DEFAULT) to come out the same in every file.
-const KEY = /^([a-z0-9]+(-[a-z0-9]+)*|DEFAULT)$/;
-
-const flatten = (node, path = []) =>
-  typeof node.value === 'string'
-    ? [{ path, value: node.value }]
-    : Object.entries(node).flatMap(([key, child]) => {
-        if (!KEY.test(key)) throw new Error(`Bad token key "${key}" in ${path.join('.')}`);
-        return flatten(child, [...path, key]);
-      });
-
-const lookup = (sets, ref) => {
-  for (const set of sets) {
-    const token = ref.split('.').reduce((node, key) => node?.[key], set);
-    if (typeof token?.value === 'string') return token.value;
-  }
-  throw new Error(`Unknown reference {${ref}}`);
-};
-
-// Replaces every {color.x.y} in a value, including ones inside oklch(from …).
-const resolve = (value, sets) =>
-  value.replace(/\{([^}]+)\}/g, (_, ref) => resolve(lookup(sets, ref), sets));
-
-const load = (name) => {
-  const sets = [tokens.Spectrum, tokens[name]];
-  return flatten(tokens[name]).map(({ path, value }) => ({
-    path,
-    name: path.join('-').toLowerCase(),
-    value: resolve(value, sets),
-  }));
-};
-
-const spectrum = load('Spectrum');
-const light = load('Light');
-const dark = load('Dark');
+const spectrum = loadSet(tokens, 'Spectrum');
+const light = loadSet(tokens, 'Light');
+const dark = loadSet(tokens, 'Dark');
 
 const camel = (key) => key.toLowerCase().replace(/-(\w)/g, (_, c) => c.toUpperCase());
 
@@ -91,25 +59,9 @@ const reactColors = (list) => nest(list, (t) => toReactNative(t.value), camel);
 const cssVars = (selector, list) =>
   `${selector} {\n${list.map((t) => `  --${t.name}: ${t.value};`).join('\n')}\n}`;
 
-// Tailwind v4 namespace for each functional colour group. A group listed with
-// a prefix keeps it in the class name: icon tokens become text-icon-*.
-//
 // The block is `inline` so utilities keep var(--color-…) rather than a theme
 // variable resolved once at :root; that is what lets .theme-dark on a wrapper
 // switch the functional colours.
-const NAMESPACES = {
-  'background-color': [['background']],
-  'border-color': [['border']],
-  'outline-color': [['outline'], ['border']],
-  'text-color': [['text'], ['icon', 'icon']],
-  'box-shadow-color': [['background']],
-};
-
-const utilityName = (path, prefix) => {
-  const parts = [prefix, ...path.slice(2)].filter(Boolean);
-  return parts.at(-1) === 'DEFAULT' ? parts.slice(0, -1) : parts;
-};
-
 const tailwindTheme = () => {
   const blocks = Object.entries(NAMESPACES).map(([namespace, groups]) =>
     groups

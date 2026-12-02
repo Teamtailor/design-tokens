@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Token preview</title>
+  <link rel="stylesheet" href="/style.css">
+  <style id="tokens"></style>
+</head>
+<body class="theme-light">
+  <header class="top">
+    <div class="title">
+      <h1>Token preview</h1>
+      <span class="status" id="status">Connecting…</span>
+    </div>
+    <nav class="tabs" id="tabs">
+      <a href="#spectrum">Spectrum</a>
+      <a href="#themes">Themes</a>
+      <a href="#contrast">Contrast</a>
+      <a href="#changes">Changes <span class="count" id="change-count"></span></a>
+    </nav>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Filter tokens" aria-label="Filter tokens">
+      <button id="page-theme" type="button">Dark page</button>
+    </div>
+  </header>
+  <div class="banner" id="banner" hidden></div>
+  <main id="view"></main>
+  <div class="toast" id="toast" hidden></div>
+  <div class="probe" id="probe" aria-hidden="true"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
