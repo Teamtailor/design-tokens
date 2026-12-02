@@ -66,9 +66,25 @@ Css files are located here and are apply by using `.theme-light` or `.theme-dark
 @teamtailor/design-tokens/src/output/theme-dark.css';
 ```
 
+## Preview tokens locally
+
+```
+npm install
+npm run preview
+```
+
+Open http://localhost:4400. The page updates every time you save `tokens.json`, so you can check a change before pushing it:
+
+- **Spectrum**: every ramp with its OKLCH lightness and chroma curve, and which theme tokens use each step
+- **Themes**: every functional token in light and dark side by side, with contrast against the canvas
+- **Contrast**: WCAG 2 contrast for any foreground group on any background group, per theme
+- **Changes**: what differs from `HEAD`, with contrast before and after. Use `npm run preview -- --base origin/main` to compare with another revision
+
+The preview only reads `tokens.json`. It doesn't write to `src/output` or `dist/output`.
+
 ## Change colors
 
-1. Create a branch and make changes in `tokens.json`
+1. Create a branch and make changes in `tokens.json`. Check them with `npm run preview`
 2. Push it. GitHub Actions regenerates `src/output` and `dist/output` and commits them to your branch (or run `npm install && npm run build` yourself)
 3. Create a PR. Merging bumps the version and publishes the package
 4. Update package.json in your repo with the new version

@@ -6,7 +6,8 @@
   "author": "Dev <dev@teamtailor.com>",
   "license": "MIT",
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "preview": "node preview/server.mjs"
   },
   "devDependencies": {
     "colorjs.io": "^0.5.2"

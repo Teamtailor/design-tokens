@@ -6,6 +6,7 @@ on:
     paths:
       - tokens.json
       - build.mjs
+      - resolve-tokens.mjs
 jobs:
   build:
     runs-on: ubuntu-latest
