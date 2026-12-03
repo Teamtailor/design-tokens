@@ -204,16 +204,16 @@ module.exports = /** @type {const} */ {
             "translucent": "rgba(26, 18, 18, 0.08)"
         },
         "success": {
-            "default": "#d5f1de"
+            "default": "#b9f8cf"
         },
         "danger": {
-            "default": "#fadddd"
+            "default": "#ffc9c9"
         },
         "warning": {
-            "default": "#f4ebc7"
+            "default": "#fee685"
         },
         "info": {
-            "default": "#d5ebf9"
+            "default": "#b8e6fe"
         },
         "action": {
             "medium": "#ebe7e0",

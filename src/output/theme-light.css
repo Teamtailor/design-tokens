@@ -134,10 +134,10 @@
   --color-border-neutral-medium: oklch(92.9% 0.0103 81.8);
   --color-border-neutral-strong: oklch(87.5% 0.0139 78.3);
   --color-border-neutral-translucent: oklch(from oklch(19.2% 0.0134 18.4) l c h / 0.08);
-  --color-border-success-default: oklch(93.3% 0.04 155.826);
-  --color-border-danger-default: oklch(92.2% 0.032 17.38);
-  --color-border-warning-default: oklch(93.8% 0.048 95.277);
-  --color-border-info-default: oklch(92.8% 0.03 236.62);
+  --color-border-success-default: oklch(92.5% 0.084 155.995);
+  --color-border-danger-default: oklch(88.5% 0.062 18.334);
+  --color-border-warning-default: oklch(92.4% 0.12 95.746);
+  --color-border-info-default: oklch(90.1% 0.058 230.902);
   --color-border-action-medium: oklch(92.9% 0.0103 81.8);
   --color-border-action-medium-active: oklch(87.5% 0.0139 78.3);
   --color-border-action-strong: linear-gradient(180deg, oklch(from #000 l c h / 0.02) 2%, oklch(from #000 l c h / 0.10) 100%);
