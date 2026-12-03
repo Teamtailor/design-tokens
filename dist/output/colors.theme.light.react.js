@@ -204,16 +204,16 @@ module.exports = /** @type {const} */ {
             "translucent": "rgba(26, 18, 18, 0.08)"
         },
         "success": {
-            "default": "#d5f1de"
+            "default": "#b9f8cf"
         },
         "danger": {
-            "default": "#fadddd"
+            "default": "#ffc9c9"
         },
         "warning": {
-            "default": "#f4ebc7"
+            "default": "#fee685"
         },
         "info": {
-            "default": "#d5ebf9"
+            "default": "#b8e6fe"
         },
         "action": {
             "medium": "#ebe7e0",
@@ -313,16 +313,16 @@ module.exports = /** @type {const} */ {
             "strong": "#fff"
         },
         "success": {
-            "default": "#34353a"
+            "default": "#0d542b"
         },
         "danger": {
-            "default": "#34353a"
+            "default": "#82181a"
         },
         "warning": {
-            "default": "#34353a"
+            "default": "#7b3306"
         },
         "info": {
-            "default": "#34353a"
+            "default": "#024a70"
         },
         "copilot": {
             "default": "#9810fa",
@@ -468,19 +468,19 @@ module.exports = /** @type {const} */ {
             "weak": "#beb4a9"
         },
         "success": {
-            "default": "#00a63e",
+            "default": "#008236",
             "strong": "#fff"
         },
         "danger": {
-            "default": "#e7000b",
+            "default": "#c10007",
             "strong": "#fff"
         },
         "warning": {
-            "default": "#e17100",
+            "default": "#bb4d00",
             "strong": "#fff"
         },
         "info": {
-            "default": "#0084d1",
+            "default": "#0069a8",
             "strong": "#fff"
         },
         "copilot": {
