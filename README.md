@@ -1,6 +1,6 @@
 # Teamtailor Design tokens
 
-Repository for converting Figma design tokens into readable format for Tailwind to be used in all Teamtailor apps.
+Repository for design tokens to be used in all Teamtailor apps.
 
 ## Install
 
