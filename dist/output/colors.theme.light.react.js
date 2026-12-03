@@ -468,19 +468,19 @@ module.exports = /** @type {const} */ {
             "weak": "#beb4a9"
         },
         "success": {
-            "default": "#00a63e",
+            "default": "#008236",
             "strong": "#fff"
         },
         "danger": {
-            "default": "#e7000b",
+            "default": "#c10007",
             "strong": "#fff"
         },
         "warning": {
-            "default": "#e17100",
+            "default": "#bb4d00",
             "strong": "#fff"
         },
         "info": {
-            "default": "#0084d1",
+            "default": "#0069a8",
             "strong": "#fff"
         },
         "copilot": {

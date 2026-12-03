@@ -272,13 +272,13 @@
   --color-text-navigation-inactive: oklch(77.45% 0.0193 70.55);
   --color-icon-neutral-default: oklch(from #fff l c h / 0.93);
   --color-icon-neutral-weak: oklch(65.4% 0.0224 53.1);
-  --color-icon-success-default: oklch(62.7% 0.194 149.214);
+  --color-icon-success-default: oklch(79.2% 0.209 151.711);
   --color-icon-success-strong: #fff;
-  --color-icon-danger-default: oklch(57.7% 0.245 27.325);
+  --color-icon-danger-default: oklch(70.4% 0.191 22.216);
   --color-icon-danger-strong: #fff;
-  --color-icon-warning-default: oklch(66.6% 0.179 58.318);
+  --color-icon-warning-default: oklch(82.8% 0.189 84.429);
   --color-icon-warning-strong: #fff;
-  --color-icon-info-default: oklch(58.8% 0.158 241.966);
+  --color-icon-info-default: oklch(74.6% 0.16 232.661);
   --color-icon-info-strong: #fff;
   --color-icon-copilot-default: oklch(90.2% 0.063 306.703);
   --color-icon-copilot-weak: oklch(90.2% 0.063 306.703);
