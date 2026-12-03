@@ -177,10 +177,10 @@
   --color-text-action-medium: oklch(from #fff l c h / 0.93);
   --color-text-action-medium-active: oklch(from #fff l c h / 0.93);
   --color-text-action-strong: oklch(from #fff l c h / 0.93);
-  --color-text-success-default: oklch(98.5% 0 0);
-  --color-text-danger-default: oklch(98.5% 0 0);
-  --color-text-warning-default: oklch(98.5% 0 0);
-  --color-text-info-default: oklch(98.5% 0 0);
+  --color-text-success-default: oklch(96.2% 0.044 156.743);
+  --color-text-danger-default: oklch(93.6% 0.032 17.717);
+  --color-text-warning-default: oklch(96.2% 0.059 95.617);
+  --color-text-info-default: oklch(95.1% 0.026 236.824);
   --color-text-copilot-default: oklch(97.7% 0.014 308.299);
   --color-text-copilot-weak: oklch(97.7% 0.014 308.299);
   --color-text-copilot-medium: #fff;

@@ -313,16 +313,16 @@ module.exports = /** @type {const} */ {
       "strong": "rgba(255, 255, 255, 0.93)"
     },
     "success": {
-      "default": "#fafafa"
+      "default": "#dcfce7"
     },
     "danger": {
-      "default": "#fafafa"
+      "default": "#ffe2e2"
     },
     "warning": {
-      "default": "#fafafa"
+      "default": "#fef3c6"
     },
     "info": {
-      "default": "#fafafa"
+      "default": "#dff2fe"
     },
     "copilot": {
       "default": "#faf5ff",
