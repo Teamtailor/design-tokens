@@ -18,7 +18,7 @@ module.exports = /** @type {const} */ {
       "strong": "#1a1212",
       "strongHover": "#291c1b",
       "track": "#685451",
-      "translucent": "rgba(52, 53, 58, 0.25)"
+      "translucent": "rgba(72, 52, 52, 0.25)"
     },
     "success": {
       "default": "#032e15",

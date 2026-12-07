@@ -12,7 +12,7 @@
   --color-background-neutral-strong: oklch(29.7% 0.0257 18.7);
   --color-background-neutral-strong-hover: oklch(38.7% 0.0283 21.75);
   --color-background-neutral-track: oklch(92.9% 0.0103 81.8);
-  --color-background-neutral-translucent: oklch(from oklch(33.0% 0.009 276.875) l c h / 0.1);
+  --color-background-neutral-translucent: oklch(from oklch(34.8% 0.029 18.6) l c h / 0.1);
   --color-background-success-default: oklch(98.2% 0.018 155.826);
   --color-background-success-strong: oklch(72.3% 0.219 149.579);
   --color-background-danger-default: oklch(97.1% 0.013 17.38);
@@ -125,7 +125,7 @@
   --color-background-decorative-citron-medium: oklch(65.4% 0.1484 115.2);
   --color-background-decorative-citron-strong: oklch(42.5% 0.0964 115.2);
   --color-background-decorative-citron-weak: oklch(92.9% 0.1215 111.6);
-  --color-background-scrim: oklch(from oklch(27.4% 0.006 286.033) l c h / 0.5);
+  --color-background-scrim: oklch(from oklch(29.7% 0.0257 18.7) l c h / 0.5);
   --color-background-skeleton: oklch(87.5% 0.0139 78.3);
   --color-background-selection: oklch(from oklch(46.6% 0.0268 30) l c h / 0.1);
   --color-background-overlay-control: oklch(from oklch(24.2% 0.0208 23.7) l c h / 0.6);
