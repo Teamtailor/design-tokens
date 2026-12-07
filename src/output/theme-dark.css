@@ -12,7 +12,7 @@
   --color-background-neutral-strong: oklch(19.2% 0.0134 18.4);
   --color-background-neutral-strong-hover: oklch(24.2% 0.0208 23.7);
   --color-background-neutral-track: oklch(46.6% 0.0268 30);
-  --color-background-neutral-translucent: oklch(from oklch(33.0% 0.009 276.875) l c h / 0.25);
+  --color-background-neutral-translucent: oklch(from oklch(34.8% 0.029 18.6) l c h / 0.25);
   --color-background-success-default: oklch(26.6% 0.065 152.934);
   --color-background-success-strong: oklch(44.8% 0.119 151.328);
   --color-background-danger-default: oklch(25.8% 0.092 26.042);

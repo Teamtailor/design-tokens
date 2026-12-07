@@ -18,7 +18,7 @@ module.exports = /** @type {const} */ {
             "strong": "#392828",
             "strongHover": "#533e3d",
             "track": "#ebe7e0",
-            "translucent": "rgba(52, 53, 58, 0.1)"
+            "translucent": "rgba(72, 52, 52, 0.1)"
         },
         "success": {
             "default": "#f0fdf4",
@@ -188,7 +188,7 @@ module.exports = /** @type {const} */ {
                 "weak": "#eaf08e"
             }
         },
-        "scrim": "rgba(39, 39, 42, 0.5)",
+        "scrim": "rgba(57, 40, 40, 0.5)",
         "skeleton": "#dbd5cc",
         "selection": "rgba(104, 84, 81, 0.1)",
         "overlay": {
