@@ -8,16 +8,32 @@ const tokens = JSON.parse(readFileSync('tokens.json', 'utf8'));
 // Ramps that follow Tailwind end at 950; they used to end at 1000. Until apps
 // have moved over, each such ramp also gets a deprecated 1000 equal to its 950.
 // Remove this once nothing uses red-1000 and the like.
-const withDeprecated1000 = (list) =>
+//
+// Steps dropped when a ramp was remapped get the same treatment, pointing at
+// the new step closest in colour. Remove each once nothing uses it.
+const REMOVED_STEPS = {
+  citron: { 25: '50', 975: '950' },
+};
+
+const alias = (t, ramp, step, target) => {
+  const path = ['color', ramp, step];
+  return { ...t, path, name: path.join('-'), deprecated: `use ${ramp}-${target}` };
+};
+
+const withDeprecatedSteps = (list) =>
   list.flatMap((t) => {
     const [, ramp, step] = t.path;
-    const has1000 = list.some((o) => o.path[1] === ramp && o.path[2] === '1000');
-    if (step !== '950' || has1000) return [t];
-    const path = ['color', ramp, '1000'];
-    return [t, { ...t, path, name: path.join('-'), deprecated: `use ${ramp}-950` }];
+    const exists = (s) => list.some((o) => o.path[1] === ramp && o.path[2] === s);
+    const removed = Object.entries(REMOVED_STEPS[ramp] ?? {})
+      .filter(([from, to]) => to === step && !exists(from))
+      .map(([from]) => alias(t, ramp, from, step));
+    const before = removed.filter((a) => Number(a.path[2]) < Number(step));
+    const after = removed.filter((a) => Number(a.path[2]) > Number(step));
+    if (step === '950' && !exists('1000')) after.push(alias(t, ramp, '1000', '950'));
+    return [...before, t, ...after];
   });
 
-const spectrum = withDeprecated1000(loadSet(tokens, 'Spectrum'));
+const spectrum = withDeprecatedSteps(loadSet(tokens, 'Spectrum'));
 const light = loadSet(tokens, 'Light');
 const dark = loadSet(tokens, 'Dark');
 

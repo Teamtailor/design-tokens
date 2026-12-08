@@ -121,10 +121,10 @@
   --color-background-decorative-pink-weak: oklch(24.3% 0.0989 359);
   --color-background-decorative-pink-medium: oklch(86.6% 0.1068 332.2);
   --color-background-decorative-pink-strong: oklch(58% 0.2199 358.3);
-  --color-background-decorative-citron-default: oklch(24% 0.0548 116);
-  --color-background-decorative-citron-weak: oklch(24% 0.0548 116);
-  --color-background-decorative-citron-medium: oklch(58.1% 0.1322 115.5);
-  --color-background-decorative-citron-strong: oklch(58.1% 0.1322 115.5);
+  --color-background-decorative-citron-default: oklch(27.7% 0.052 111.572);
+  --color-background-decorative-citron-weak: oklch(27.7% 0.052 111.572);
+  --color-background-decorative-citron-medium: oklch(65.8% 0.145 111.496);
+  --color-background-decorative-citron-strong: oklch(65.8% 0.145 111.496);
   --color-background-scrim: oklch(from oklch(19.2% 0.0134 18.4) l c h / 0.82);
   --color-background-skeleton: oklch(46.6% 0.0268 30);
   --color-background-selection: oklch(from oklch(95.9% 0.0074 80.7) l c h / 0.1);
@@ -162,7 +162,7 @@
   --color-border-decorative-red-medium: oklch(44.4% 0.177 26.899);
   --color-border-decorative-stone-medium: oklch(29.7% 0.0257 18.7);
   --color-border-decorative-pink-medium: oklch(42.7% 0.1736 358.2);
-  --color-border-decorative-citron-medium: oklch(42.5% 0.0964 115.2);
+  --color-border-decorative-citron-medium: oklch(45.9% 0.095 111.572);
   --color-outline-focus-default: oklch(from oklch(81% 0.1451 336.2) l c h / 0.8);
   --color-outline-focus-neutral: oklch(from oklch(98% 0.0045 78.3) l c h / 0.5);
   --color-text-neutral-default: oklch(from #fff l c h / 0.93);
@@ -265,8 +265,8 @@
   --color-text-decorative-pink-weak: oklch(86.6% 0.1068 332.2);
   --color-text-decorative-pink-medium: oklch(34.8% 0.029 18.6);
   --color-text-decorative-pink-strong: #fff;
-  --color-text-decorative-citron-default: oklch(95.8% 0.0831 110.1);
-  --color-text-decorative-citron-weak: oklch(88.4% 0.138 113.8);
+  --color-text-decorative-citron-default: oklch(98.4% 0.027 111.572);
+  --color-text-decorative-citron-weak: oklch(92.9% 0.121 111.572);
   --color-text-decorative-citron-medium: #fff;
   --color-text-decorative-citron-strong: #fff;
   --color-text-navigation-inactive: oklch(77.45% 0.0193 70.55);
@@ -364,8 +364,8 @@
   --color-icon-decorative-pink-weak: oklch(86.6% 0.1068 332.2);
   --color-icon-decorative-pink-medium: oklch(34.8% 0.029 18.6);
   --color-icon-decorative-pink-strong: #fff;
-  --color-icon-decorative-citron-default: oklch(88.4% 0.138 113.8);
-  --color-icon-decorative-citron-weak: oklch(88.4% 0.138 113.8);
+  --color-icon-decorative-citron-default: oklch(92.9% 0.121 111.572);
+  --color-icon-decorative-citron-weak: oklch(92.9% 0.121 111.572);
   --color-icon-decorative-citron-medium: #fff;
   --color-icon-decorative-citron-strong: #fff;
 }

@@ -182,10 +182,10 @@ module.exports = /** @type {const} */ {
                 "weak": "#fee6fe"
             },
             "citron": {
-                "default": "#f4f7b6",
-                "medium": "#8e9a00",
-                "strong": "#4d5400",
-                "weak": "#eaf08e"
+                "default": "#fafce7",
+                "medium": "#babf00",
+                "strong": "#5a5c0e",
+                "weak": "#f4f8c5"
             }
         },
         "scrim": "rgba(57, 40, 40, 0.5)",
@@ -285,7 +285,7 @@ module.exports = /** @type {const} */ {
                 "medium": "#f24190"
             },
             "citron": {
-                "medium": "#8e9a00"
+                "medium": "#5a5c0e"
             }
         }
     },
@@ -452,8 +452,8 @@ module.exports = /** @type {const} */ {
                 "strong": "#fff"
             },
             "citron": {
-                "default": "#4d5400",
-                "weak": "#373d00",
+                "default": "#959901",
+                "weak": "#5a5c0e",
                 "medium": "#fff",
                 "strong": "#fff"
             }
@@ -611,8 +611,8 @@ module.exports = /** @type {const} */ {
                 "strong": "#fff"
             },
             "citron": {
-                "default": "#4d5400",
-                "weak": "#373d00",
+                "default": "#959901",
+                "weak": "#5a5c0e",
                 "medium": "#fff",
                 "strong": "#fff"
             }
