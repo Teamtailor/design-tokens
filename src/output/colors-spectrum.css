@@ -254,18 +254,18 @@
   --color-stone-950: oklch(29.7% 0.0257 18.7);
   --color-stone-975: oklch(24.2% 0.0208 23.7);
   --color-stone-1000: oklch(19.2% 0.0134 18.4);
-  --color-citron-25: oklch(98.4% 0.048 108.5);
-  --color-citron-50: oklch(95.8% 0.0831 110.1);
-  --color-citron-100: oklch(92.9% 0.1215 111.6);
-  --color-citron-200: oklch(88.4% 0.138 113.8);
-  --color-citron-300: oklch(83.4% 0.1592 116.4);
-  --color-citron-400: oklch(75% 0.176 118.9);
-  --color-citron-500: oklch(65.4% 0.1484 115.2);
-  --color-citron-600: oklch(58.1% 0.1322 115.5);
-  --color-citron-700: oklch(50.6% 0.115 115.4);
-  --color-citron-800: oklch(42.5% 0.0964 115.2);
-  --color-citron-900: oklch(38.6% 0.088 115.8);
-  --color-citron-950: oklch(34.2% 0.0781 115.8);
-  --color-citron-975: oklch(29.4% 0.0671 115.9);
-  --color-citron-1000: oklch(24% 0.0548 116);
+  --color-citron-25: oklch(98.4% 0.027 111.572); /* deprecated: use citron-50 */
+  --color-citron-50: oklch(98.4% 0.027 111.572);
+  --color-citron-100: oklch(96.4% 0.066 111.572);
+  --color-citron-200: oklch(92.9% 0.121 111.572);
+  --color-citron-300: oklch(89% 0.177 111.572);
+  --color-citron-400: oklch(83.7% 0.185 111.465);
+  --color-citron-500: oklch(77.4% 0.171 111.457);
+  --color-citron-600: oklch(65.8% 0.145 111.496);
+  --color-citron-700: oklch(53.7% 0.118 111.572);
+  --color-citron-800: oklch(45.9% 0.095 111.572);
+  --color-citron-900: oklch(40.8% 0.076 111.572);
+  --color-citron-950: oklch(27.7% 0.052 111.572);
+  --color-citron-975: oklch(27.7% 0.052 111.572); /* deprecated: use citron-950 */
+  --color-citron-1000: oklch(27.7% 0.052 111.572); /* deprecated: use citron-950 */
 }
