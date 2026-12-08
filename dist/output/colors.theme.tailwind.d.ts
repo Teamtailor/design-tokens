@@ -141,12 +141,6 @@ declare const _exports: {
                 medium: string;
                 strong: string;
             };
-            zinc: {
-                DEFAULT: string;
-                weak: string;
-                medium: string;
-                strong: string;
-            };
             cerise: {
                 DEFAULT: string;
                 weak: string;
@@ -260,9 +254,6 @@ declare const _exports: {
                 medium: string;
             };
             yellow: {
-                medium: string;
-            };
-            zinc: {
                 medium: string;
             };
             cerise: {
@@ -417,12 +408,6 @@ declare const _exports: {
                 medium: string;
                 strong: string;
             };
-            zinc: {
-                DEFAULT: string;
-                weak: string;
-                medium: string;
-                strong: string;
-            };
             rose: {
                 DEFAULT: string;
                 weak: string;
@@ -571,12 +556,6 @@ declare const _exports: {
                 strong: string;
             };
             yellow: {
-                DEFAULT: string;
-                weak: string;
-                medium: string;
-                strong: string;
-            };
-            zinc: {
                 DEFAULT: string;
                 weak: string;
                 medium: string;
