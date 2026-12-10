@@ -145,12 +145,6 @@ module.exports = /** @type {const} */ {
                 "medium": "var(--color-background-decorative-yellow-medium)",
                 "strong": "var(--color-background-decorative-yellow-strong)"
             },
-            "zinc": {
-                "DEFAULT": "var(--color-background-decorative-zinc-default)",
-                "weak": "var(--color-background-decorative-zinc-weak)",
-                "medium": "var(--color-background-decorative-zinc-medium)",
-                "strong": "var(--color-background-decorative-zinc-strong)"
-            },
             "cerise": {
                 "DEFAULT": "var(--color-background-decorative-cerise-default)",
                 "weak": "var(--color-background-decorative-cerise-weak)",
@@ -265,9 +259,6 @@ module.exports = /** @type {const} */ {
             },
             "yellow": {
                 "medium": "var(--color-border-decorative-yellow-medium)"
-            },
-            "zinc": {
-                "medium": "var(--color-border-decorative-zinc-medium)"
             },
             "cerise": {
                 "medium": "var(--color-border-decorative-cerise-medium)"
@@ -421,12 +412,6 @@ module.exports = /** @type {const} */ {
                 "medium": "var(--color-text-decorative-yellow-medium)",
                 "strong": "var(--color-text-decorative-yellow-strong)"
             },
-            "zinc": {
-                "DEFAULT": "var(--color-text-decorative-zinc-default)",
-                "weak": "var(--color-text-decorative-zinc-weak)",
-                "medium": "var(--color-text-decorative-zinc-medium)",
-                "strong": "var(--color-text-decorative-zinc-strong)"
-            },
             "rose": {
                 "DEFAULT": "var(--color-text-decorative-rose-default)",
                 "weak": "var(--color-text-decorative-rose-weak)",
@@ -579,12 +564,6 @@ module.exports = /** @type {const} */ {
                 "weak": "var(--color-icon-decorative-yellow-weak)",
                 "medium": "var(--color-icon-decorative-yellow-medium)",
                 "strong": "var(--color-icon-decorative-yellow-strong)"
-            },
-            "zinc": {
-                "DEFAULT": "var(--color-icon-decorative-zinc-default)",
-                "weak": "var(--color-icon-decorative-zinc-weak)",
-                "medium": "var(--color-icon-decorative-zinc-medium)",
-                "strong": "var(--color-icon-decorative-zinc-strong)"
             },
             "rose": {
                 "DEFAULT": "var(--color-icon-decorative-rose-default)",

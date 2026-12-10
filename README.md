@@ -12,18 +12,18 @@ yarn add -D @teamtailor/design-tokens
 
 ### Tailwind v4
 
-Import the generated `@theme` block after Tailwind's own theme. It adds the spectrum (`bg-zinc-100`) and the functional colours (`bg-neutral`, `text-icon-success`, `border-neutral-medium`, `outline-focus`, `shadow-canvas`).
+Import the generated `@theme` block after Tailwind's own theme. It adds the spectrum (`bg-stone-100`) and the functional colours (`bg-neutral`, `text-icon-success`, `border-neutral-medium`, `outline-focus`, `shadow-canvas`).
 
 ```css
 @import 'tailwindcss/theme.css' layer(theme);
 @import '@teamtailor/design-tokens/src/output/tailwind-theme.css';
 ```
 
-The functional colours point at variables, so the theme files below are still needed at runtime, and `colors-spectrum.css` if your own CSS uses `var(--color-zinc-100)` and similar.
+The functional colours point at variables, so the theme files below are still needed at runtime, and `colors-spectrum.css` if your own CSS uses `var(--color-stone-100)` and similar.
 
 #### Deprecated `-1000` steps
 
-Every ramp except stone, pink, citron and zinc now uses Tailwind's default colours and ends at `950`. Until apps have moved over, these ramps still have a deprecated `1000` (for example `bg-red-1000`) with the same value as `950`. Use `950` instead; the `1000` steps will be removed.
+Every ramp except stone, pink and citron now uses Tailwind's default colours and ends at `950`. Until apps have moved over, these ramps still have a deprecated `1000` (for example `bg-red-1000`) with the same value as `950`. Use `950` instead; the `1000` steps will be removed.
 
 ### Tailwind v3
 

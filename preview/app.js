@@ -271,7 +271,7 @@ const renderSpectrum = () => {
 
   return `<p class="lede">Lightness (L, solid line) and chroma (C, dashed, scaled to 0.4) in OKLCH under each ramp.
     Crossed-out steps aren't referenced by any light or dark token.
-    Every step is a class with any colour utility, such as <code>bg-zinc-100</code>, <code>text-zinc-100</code> or <code>border-zinc-100</code>.
+    Every step is a class with any colour utility, such as <code>bg-stone-100</code>, <code>text-stone-100</code> or <code>border-stone-100</code>.
     Click a swatch to copy its variable.</p>
     <div class="controls">
       <label class="check"><input type="checkbox" id="show-tailwind" ${state.tailwind ? 'checked' : ''}> Compare with Tailwind ${esc(state.data.tailwind?.version ?? '')}</label>

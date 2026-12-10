@@ -145,12 +145,6 @@ module.exports = /** @type {const} */ {
         "medium": "#d08700",
         "strong": "#d08700"
       },
-      "zinc": {
-        "default": "#27272a",
-        "weak": "#0f0f10",
-        "medium": "#57595f",
-        "strong": "#57595f"
-      },
       "cerise": {
         "default": "#510424",
         "weak": "#510424",
@@ -265,9 +259,6 @@ module.exports = /** @type {const} */ {
       },
       "yellow": {
         "medium": "#894b00"
-      },
-      "zinc": {
-        "medium": "#27272a"
       },
       "cerise": {
         "medium": "#a3004c"
@@ -421,12 +412,6 @@ module.exports = /** @type {const} */ {
         "medium": "#fff",
         "strong": "#fff"
       },
-      "zinc": {
-        "default": "#fafafa",
-        "weak": "#e4e4e7",
-        "medium": "#fff",
-        "strong": "#fff"
-      },
       "rose": {
         "default": "#fff1f2",
         "weak": "#ffccd3",
@@ -577,12 +562,6 @@ module.exports = /** @type {const} */ {
       "yellow": {
         "default": "#fff085",
         "weak": "#fff085",
-        "medium": "#fff",
-        "strong": "#fff"
-      },
-      "zinc": {
-        "default": "#e4e4e7",
-        "weak": "#e4e4e7",
         "medium": "#fff",
         "strong": "#fff"
       },
